@@ -1,0 +1,15 @@
+{
+  "external_id": 236,
+  "name": "Методи оптимізації",
+  "academic_year": "2025/2026",
+  "semester": 1,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91501, "university_grade": 87, "attempt": 1, "assessment_type": 11, "assessment_date": "2026-01-15" },
+    { "student_external_id": 91502, "university_grade": 80, "attempt": 1, "assessment_type": 11, "assessment_date": "2026-01-15" },
+    { "student_external_id": 91503, "university_grade": 95, "attempt": 1, "assessment_type": 11, "assessment_date": "2026-01-15" },
+    { "student_external_id": 91504, "university_grade": 72, "attempt": 1, "assessment_type": 11, "assessment_date": "2026-01-15" },
+    { "student_external_id": 91505, "university_grade": 84, "attempt": 1, "assessment_type": 11, "assessment_date": "2026-01-15" }
+  ]
+}

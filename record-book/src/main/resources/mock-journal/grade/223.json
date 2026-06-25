@@ -1,0 +1,16 @@
+{
+  "external_id": 223,
+  "name": "Числові методи",
+  "academic_year": "2024/2025",
+  "semester": 1,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91301, "university_grade": 83, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-14" },
+    { "student_external_id": 91302, "university_grade": 90, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-14" },
+    { "student_external_id": 91303, "university_grade": 74, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-14" },
+    { "student_external_id": 91304, "university_grade": 77, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-14" },
+    { "student_external_id": 91305, "university_grade": 86, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-14" },
+    { "student_external_id": 91306, "university_grade": 69, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-14" }
+  ]
+}

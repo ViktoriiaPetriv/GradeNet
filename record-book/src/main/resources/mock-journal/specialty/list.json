@@ -1,0 +1,82 @@
+[
+  {
+    "external_id": 10001,
+    "name": "Економіка",
+    "code": "051",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10002,
+    "name": "Менеджмент",
+    "code": "073",
+    "degree": "master",
+    "graduation_year": 2026,
+    "study_form": "part_time"
+  },
+  {
+    "external_id": 10003,
+    "name": "Право",
+    "code": "081",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10004,
+    "name": "Математика",
+    "code": "111",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10005,
+    "name": "Інженерія програмного забезпечення",
+    "code": "121",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10006,
+    "name": "Комп'ютерні науки",
+    "code": "122",
+    "degree": "master",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10007,
+    "name": "Агрономія",
+    "code": "201",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10008,
+    "name": "Соціальна робота",
+    "code": "231",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "part_time"
+  },
+  {
+    "external_id": 10009,
+    "name": "Туризм",
+    "code": "242",
+    "degree": "bachelor",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  },
+  {
+    "external_id": 10010,
+    "name": "Міжнародні економічні відносини",
+    "code": "292",
+    "degree": "master",
+    "graduation_year": 2026,
+    "study_form": "full_time"
+  }
+]

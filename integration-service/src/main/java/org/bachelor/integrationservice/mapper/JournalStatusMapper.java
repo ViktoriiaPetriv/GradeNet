@@ -18,5 +18,6 @@ public interface JournalStatusMapper {
     @Mapping(target = "totalHours", ignore = true)
     @Mapping(target = "academicYear", ignore = true)
     @Mapping(target = "attempts", ignore = true)
+    @Mapping(target = "assessmentType", ignore = true)
     JournalDisciplineStatusDTO toDisciplineStatus(JournalDisciplineDTO source);
 }

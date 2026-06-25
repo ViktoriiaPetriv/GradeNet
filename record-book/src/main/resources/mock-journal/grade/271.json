@@ -1,0 +1,15 @@
+{
+  "external_id": 271,
+  "name": "Кваліфікаційна робота",
+  "academic_year": "2025/2026",
+  "semester": 2,
+  "ects_credits": 15,
+  "total_hours": 450,
+  "grades": [
+    { "student_external_id": 91501, "university_grade": 88, "attempt": 1, "assessment_type": 32, "assessment_date": "2026-06-16" },
+    { "student_external_id": 91502, "university_grade": 80, "attempt": 1, "assessment_type": 32, "assessment_date": "2026-06-16" },
+    { "student_external_id": 91503, "university_grade": 96, "attempt": 1, "assessment_type": 32, "assessment_date": "2026-06-16" },
+    { "student_external_id": 91504, "university_grade": 74, "attempt": 1, "assessment_type": 32, "assessment_date": "2026-06-16" },
+    { "student_external_id": 91505, "university_grade": 85, "attempt": 1, "assessment_type": 32, "assessment_date": "2026-06-16" }
+  ]
+}

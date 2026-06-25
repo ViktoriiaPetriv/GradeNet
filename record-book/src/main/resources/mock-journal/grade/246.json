@@ -1,0 +1,17 @@
+{
+  "external_id": 246,
+  "name": "Технології соціальної роботи",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91701, "university_grade": 84, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" },
+    { "student_external_id": 91702, "university_grade": 71, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" },
+    { "student_external_id": 91703, "university_grade": 79, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" },
+    { "student_external_id": 91704, "university_grade": 93, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" },
+    { "student_external_id": 91705, "university_grade": 85, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" },
+    { "student_external_id": 91706, "university_grade": 80, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" },
+    { "student_external_id": 91707, "university_grade": 68, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-19" }
+  ]
+}

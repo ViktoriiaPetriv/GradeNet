@@ -13,6 +13,7 @@ import org.bachelor.addservice.model.dto.CommissionMemberDTO;
 import org.bachelor.addservice.model.dto.PageResponse;
 import org.bachelor.addservice.model.entity.Commission;
 import org.bachelor.addservice.model.entity.CommissionMember;
+import org.bachelor.addservice.repository.AdditionalWorkRepository;
 import org.bachelor.addservice.repository.CommissionMemberRepository;
 import org.bachelor.addservice.repository.CommissionRepository;
 import org.bachelor.addservice.service.CommissionService;
@@ -31,6 +32,7 @@ public class CommissionServiceImpl implements CommissionService {
 
     private final CommissionRepository commissionRepository;
     private final CommissionMemberRepository memberRepository;
+    private final AdditionalWorkRepository additionalWorkRepository;
     private final CommissionMapper commissionMapper;
     private final CommissionMemberMapper memberMapper;
 
@@ -93,6 +95,9 @@ public class CommissionServiceImpl implements CommissionService {
     @Override
     public void delete(Long id) {
         Commission commission = findCommissionById(id);
+        if (additionalWorkRepository.existsByCommissionId(id)) {
+            throw new RestException("Неможливо видалити комісію: існують прив'язані додаткові роботи");
+        }
         commissionRepository.delete(commission);
     }
 

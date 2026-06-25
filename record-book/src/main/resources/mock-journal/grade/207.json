@@ -1,0 +1,17 @@
+{
+  "external_id": 207,
+  "name": "Стратегічний менеджмент",
+  "academic_year": "2024/2025",
+  "semester": 1,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91101, "university_grade": 91, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" },
+    { "student_external_id": 91102, "university_grade": 82, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" },
+    { "student_external_id": 91103, "university_grade": 76, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" },
+    { "student_external_id": 91104, "university_grade": 71, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" },
+    { "student_external_id": 91105, "university_grade": 83, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" },
+    { "student_external_id": 91106, "university_grade": 68, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" },
+    { "student_external_id": 91107, "university_grade": 78, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-17" }
+  ]
+}

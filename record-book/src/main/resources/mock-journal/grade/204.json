@@ -1,0 +1,19 @@
+{
+  "external_id": 204,
+  "name": "Бухгалтерський облік",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91001, "university_grade": 75, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91002, "university_grade": 88, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91003, "university_grade": 94, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91004, "university_grade": 70, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91005, "university_grade": 82, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91006, "university_grade": 55, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91006, "university_grade": 69, "attempt": 2, "assessment_type": 12, "assessment_date": "2024-06-26" },
+    { "student_external_id": 91007, "university_grade": 77, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" },
+    { "student_external_id": 91008, "university_grade": 83, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-12" }
+  ]
+}

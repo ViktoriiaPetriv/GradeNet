@@ -59,6 +59,11 @@ public class JournalImportService {
                         .filter(Objects::nonNull)
                         .distinct().sorted().collect(Collectors.toList());
                 dto.setAttempts(attempts.isEmpty() ? List.of(1) : attempts);
+                Integer assessmentType = detail.getGrades().stream()
+                        .map(JournalStudentGradeDTO::getAssessmentType)
+                        .filter(Objects::nonNull)
+                        .findFirst().orElse(null);
+                dto.setAssessmentType(assessmentType);
             } catch (Exception e) {
                 log.warn("Could not fetch detail for discipline {}: {}", d.getExternalId(), e.getMessage());
                 dto.setAttempts(List.of(1));
@@ -75,6 +80,8 @@ public class JournalImportService {
         Map<Long, Map<Integer, Map<Long, Long>>> overrides =
                 request.getProfessorOverridesByStudent() != null
                         ? request.getProfessorOverridesByStudent() : Map.of();
+        Map<Long, Long> commissionMap = request.getCommissionByDisciplineId() != null
+                ? request.getCommissionByDisciplineId() : Map.of();
 
         Set<Long> selectedStudentIds = request.getSelectedStudentExternalIds() != null
                 && !request.getSelectedStudentExternalIds().isEmpty()
@@ -104,7 +111,7 @@ public class JournalImportService {
             int[] counts = processDisciplineEntry(entry.getKey(), entry.getValue(), disciplineOverrides,
                     disciplineNameById, disciplineByName, offeringId, academicYear,
                     selectedStudentIds, journalStudentById, systemUserByEmail,
-                    matchedUserIds, unmatchedStudents, errors, request.getCommissionId(), authHeader);
+                    matchedUserIds, unmatchedStudents, errors, commissionMap, authHeader);
             disciplinesProcessed += counts[0];
             gradesCreated += counts[1];
         }
@@ -142,7 +149,7 @@ public class JournalImportService {
             long offeringId, String academicYear, Set<Long> selectedStudentIds,
             Map<Long, JournalStudentDTO> journalStudentById, Map<String, UserDTO> systemUserByEmail,
             Set<Long> matchedUserIds, List<String> unmatchedStudents,
-            List<ImportErrorDTO> errors, Long commissionId, String authHeader) {
+            List<ImportErrorDTO> errors, Map<Long, Long> commissionMap, String authHeader) {
 
         JournalDisciplineDetailDTO detail;
         try {
@@ -161,6 +168,7 @@ public class JournalImportService {
                 .findFirst().orElse(null);
 
         if (isAdditionalWorkType(firstAssessmentType)) {
+            Long commissionId = commissionMap.get(extDisciplineId);
             if (commissionId == null) {
                 errors.add(new ImportErrorDTO(null, detail.getName(),
                         "Тип контролю '" + assessmentTypeLabel(firstAssessmentType) + "' є додатковою роботою — вкажіть комісію в запиті"));
@@ -234,10 +242,19 @@ public class JournalImportService {
             matchedUserIds.add(user.getId());
             try {
                 String[] grades = convertAdditionalWorkGrade(grade.getUniversityGrade(), assessmentType);
-                addClient.createAdditionalWork(
+                String state = grade.getUniversityGrade() == null ? "IN_PROGRESS"
+                        : grade.getUniversityGrade() >= 60 ? "COMPLETED" : "FAILED";
+                Long workId = addClient.createAdditionalWork(
                         book.getId(), commissionId, workType, detail.getName(),
                         grade.getAssessmentDate(), grade.getUniversityGrade(),
-                        grades[0], grades[1], authHeader);
+                        grades[0], grades[1],
+                        detail.getSemester(), detail.getAcademicYear(),
+                        detail.getTotalHours(), detail.getEctsCredits(),
+                        state, authHeader);
+                if ("COURSE_WORK".equals(workType) && workId != null && detail.getSemester() != null) {
+                    addClient.createCourseWorkDetails(workId, detail.getSemester(),
+                            detail.getEctsCredits(), detail.getTotalHours(), state, authHeader);
+                }
                 created++;
             } catch (Exception e) {
                 String name = jStudent.getLastName() + " " + jStudent.getFirstName();
@@ -259,28 +276,25 @@ public class JournalImportService {
         else if (s >= 70) ects = "C";
         else if (s >= 60) ects = "D";
         else if (s >= 50) ects = "E";
-        else if (s >= 26) ects = "FE";
+        else if (s >= 26) ects = "FX";
         else ects = "F";
 
         String national;
-        if (assessmentType == 21 || assessmentType == 22) {
-            national = s >= 50 ? "PASSED" : "NOT_PASSED";
-        } else {
-            if (s >= 90) national = "FIVE";
-            else if (s >= 70) national = "FOUR";
-            else if (s >= 50) national = "THREE";
-            else national = "TWO";
-        }
+        if (s >= 90) national = "EXCELLENT";
+        else if (s >= 70) national = "GOOD";
+        else if (s >= 50) national = "SATISFACTORY";
+        else national = "UNSATISFACTORY";
 
         return new String[]{ects, national};
     }
 
     private String additionalWorkType(int assessmentType) {
         return switch (assessmentType) {
-            case 21, 22 -> "PRACTICE";
-            case 32     -> "QUALIFICATION";
-            case 40     -> "COURSE_WORK";
-            default     -> "COURSE_WORK";
+            case 21 -> "EDUCATIONAL_PRACTICE";
+            case 22 -> "PRODUCTION_PRACTICE";
+            case 32 -> "QUALIFICATION";
+            case 40 -> "COURSE_WORK";
+            default -> "COURSE_WORK";
         };
     }
 

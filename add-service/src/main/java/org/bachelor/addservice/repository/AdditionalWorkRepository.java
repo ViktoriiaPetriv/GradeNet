@@ -13,6 +13,7 @@ import java.util.List;
 @Repository
 public interface AdditionalWorkRepository extends JpaRepository<AdditionalWork, Long> {
     List<AdditionalWork> findAllByCommissionId(Long commissionId);
+    boolean existsByCommissionId(Long commissionId);
     List<AdditionalWork> findAllByBookNumberId(Long bookNumberId);
     List<AdditionalWork> findAllByBookNumberIdIn(List<Long> bookNumberIds);
 

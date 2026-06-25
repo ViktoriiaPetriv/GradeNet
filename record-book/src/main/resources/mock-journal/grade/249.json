@@ -1,0 +1,16 @@
+{
+  "external_id": 249,
+  "name": "Туристичне країнознавство",
+  "academic_year": "2022/2023",
+  "semester": 1,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91801, "university_grade": 91, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-21" },
+    { "student_external_id": 91802, "university_grade": 69, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-21" },
+    { "student_external_id": 91803, "university_grade": 83, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-21" },
+    { "student_external_id": 91804, "university_grade": 76, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-21" },
+    { "student_external_id": 91805, "university_grade": 70, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-21" },
+    { "student_external_id": 91806, "university_grade": 79, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-21" }
+  ]
+}

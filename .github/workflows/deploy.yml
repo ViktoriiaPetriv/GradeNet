@@ -17,7 +17,7 @@ jobs:
 
     strategy:
       matrix:
-        service: [org-service, user-service, grade-service, integration-service, add-service]
+        service: [org-service, user-service, grade-service, integration-service, add-service, record-book]
 
     steps:
       - uses: actions/checkout@v4

@@ -1,0 +1,17 @@
+{
+  "external_id": 238,
+  "name": "Ґрунтознавство",
+  "academic_year": "2022/2023",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91601, "university_grade": 80, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" },
+    { "student_external_id": 91602, "university_grade": 74, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" },
+    { "student_external_id": 91603, "university_grade": 71, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" },
+    { "student_external_id": 91604, "university_grade": 65, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" },
+    { "student_external_id": 91605, "university_grade": 82, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" },
+    { "student_external_id": 91606, "university_grade": 88, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" },
+    { "student_external_id": 91607, "university_grade": 64, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-19" }
+  ]
+}

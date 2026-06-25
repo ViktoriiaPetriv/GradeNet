@@ -33,6 +33,21 @@ public class AdditionalWork {
     @Column(name = "event_date")
     private LocalDate eventDate;
 
+    @Column(name = "semester")
+    private Integer semester;
+
+    @Column(name = "academic_year", length = 9)
+    private String academicYear;
+
+    @Column(name = "total_hours")
+    private Integer totalHours;
+
+    @Column(name = "ects_credits")
+    private Integer ectsCredits;
+
+    @Column(name = "state", length = 20)
+    private String state;
+
     @Column(name = "university_grade")
     private Integer universityGrade;
 

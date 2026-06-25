@@ -1,0 +1,6 @@
+[
+  { "external_id": 91901, "first_name": "Наталія",  "last_name": "Коломієць",   "patronymic": "Петрівна",     "birth": "2001-04-13", "email": "n.kolomiets@pnu.edu.ua",   "reg_start_date": "2024-09-01" },
+  { "external_id": 91902, "first_name": "Андрій",   "last_name": "Дорошенко",   "patronymic": "Іванович",     "birth": "2001-09-28", "email": "a.doroshenko@pnu.edu.ua",  "reg_start_date": "2024-09-01" },
+  { "external_id": 91903, "first_name": "Людмила",  "last_name": "Кириченко",   "patronymic": "Сергіївна",    "birth": "2002-02-17", "email": "l.kyrychenko@pnu.edu.ua",  "reg_start_date": "2024-09-01" },
+  { "external_id": 91904, "first_name": "Максим",   "last_name": "Зінченко",    "patronymic": "Олегович",     "birth": "2001-07-09", "email": "m.zinchenko@pnu.edu.ua",   "reg_start_date": "2024-09-01" }
+]

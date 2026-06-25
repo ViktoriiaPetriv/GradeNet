@@ -1,0 +1,17 @@
+{
+  "external_id": 209,
+  "name": "Корпоративне управління",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91101, "university_grade": 93, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" },
+    { "student_external_id": 91102, "university_grade": 85, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" },
+    { "student_external_id": 91103, "university_grade": 78, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" },
+    { "student_external_id": 91104, "university_grade": 68, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" },
+    { "student_external_id": 91105, "university_grade": 79, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" },
+    { "student_external_id": 91106, "university_grade": 72, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" },
+    { "student_external_id": 91107, "university_grade": 81, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-06-13" }
+  ]
+}

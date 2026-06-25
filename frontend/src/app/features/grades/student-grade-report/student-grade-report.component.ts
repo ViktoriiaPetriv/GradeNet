@@ -109,6 +109,13 @@ export class StudentGradeReportComponent implements OnInit {
 
   nationalLabel = nationalGradeLabel;
 
+  disciplineNationalLabel(d: StudentDisciplineDTO): string {
+    const grade = this.latestGrade(d);
+    if (!grade?.nationalGrade) return '—';
+    if (grade.assessmentType === 'EXAM') return grade.nationalGrade;
+    return nationalGradeLabel(grade.nationalGrade);
+  }
+
   formatDate(d: string | null): string {
     if (!d) return '—';
     return new Date(d).toLocaleDateString('uk-UA');
@@ -132,7 +139,7 @@ export class StudentGradeReportComponent implements OnInit {
   workNationalLabel = workNationalGradeLabel;
 
   workTotalHours(w: AdditionalWork): number | string {
-    return w.courseWorkDetails?.totalHours ?? w.practiceDetails?.totalHours ?? '—';
+    return w.courseWorkDetails?.totalHours ?? w.practiceDetails?.totalHours ?? w.totalHours ?? '—';
   }
 
   commissionMembersText(w: AdditionalWork): string {
@@ -148,7 +155,7 @@ export class StudentGradeReportComponent implements OnInit {
   }
 
   workRowClass(w: AdditionalWork): string {
-    const state = w.courseWorkDetails?.state ?? w.qualificationDetails?.state;
+    const state = w.courseWorkDetails?.state ?? w.qualificationDetails?.state ?? w.state;
     if (state === 'COMPLETED') return 'row-passed';
     if (state === 'FAILED') return 'row-failed';
     return '';

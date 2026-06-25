@@ -1,5 +1,5 @@
 import { Component, signal, computed, inject, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, NgTemplateOutlet } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { forkJoin } from 'rxjs';
 import { JournalService } from '../../core/services/journal.service';
@@ -9,6 +9,7 @@ import { OrgService } from '../../core/services/org.service';
 import { CommissionService } from '../../core/services/commission.service';
 import { ToastService } from '../../core/services/toast.service';
 import { PageHeaderComponent } from '../../shared/page-header/page-header.component';
+import { ModalComponent } from '../../shared/modal/modal.component';
 import {
   JournalSpecialtyDTO,
   JournalStudentStatus,
@@ -38,12 +39,14 @@ interface DisciplineRow {
   /** attempt → studentExternalId → professorId (null = use discipline default) */
   studentProfessorOverrides: Record<number, Record<number, number | null>>;
   showStudentOverrides: boolean;
+  /** commission for additional work types (21, 22, 32, 40) */
+  commissionId: number | null;
 }
 
 @Component({
   selector: 'app-journal',
   standalone: true,
-  imports: [CommonModule, FormsModule, PageHeaderComponent],
+  imports: [CommonModule, NgTemplateOutlet, FormsModule, PageHeaderComponent, ModalComponent],
   templateUrl: './journal.component.html',
   styleUrl: './journal.component.css',
 })
@@ -109,7 +112,9 @@ export class JournalComponent implements OnInit {
 
   // Commission (for additional work types)
   commissions = signal<Commission[]>([]);
-  selectedCommissionId = signal<number | null>(null);
+  commissionPickerRow = signal<DisciplineRow | null>(null);
+  commissionPickerOpen = computed(() => this.commissionPickerRow() !== null);
+  showInactiveCommissions = signal(false);
 
   // Step 6 – result
   importResult = signal<JournalImportResult | null>(null);
@@ -129,6 +134,18 @@ export class JournalComponent implements OnInit {
     this.previewDetails().some(d =>
       d.grades.some(g => this.ADDITIONAL_WORK_TYPES.includes(g.assessmentType))
     )
+  );
+
+  hasUnassignedAdditionalWorks = computed(() =>
+    this.selectedDisciplineRows().some(r => this.isAdditionalWorkDiscipline(r) && r.commissionId === null)
+  );
+
+  activeCommissions = computed(() =>
+    this.commissions().filter(c => this.isCommissionActive(c))
+  );
+
+  inactiveCommissions = computed(() =>
+    this.commissions().filter(c => !this.isCommissionActive(c))
   );
 
   canProceedFromSpecialty = computed(() => {
@@ -152,7 +169,9 @@ export class JournalComponent implements OnInit {
       this.importAcademicYear().trim().length > 0 &&
       this.selectedDisciplineRows().length > 0 &&
       this.selectedDisciplineRows().every((r) =>
-        Object.values(r.professorByAttempt).every((v) => v !== null)
+        this.isAdditionalWorkDiscipline(r)
+          ? r.commissionId !== null
+          : Object.values(r.professorByAttempt).every((v) => v !== null)
       )
   );
 
@@ -487,6 +506,7 @@ export class JournalComponent implements OnInit {
             professorByAttempt: Object.fromEntries((d.attempts ?? [1]).map((a) => [a, null])),
             studentProfessorOverrides: {},
             showStudentOverrides: false,
+            commissionId: null,
           }))
         );
         const yearFromJournal = disciplines.find((d) => d.academicYear)?.academicYear;
@@ -678,8 +698,14 @@ export class JournalComponent implements OnInit {
 
     const selectedStudentExternalIds = this.selectedStudentRows().map((r) => r.student.externalId);
 
+    const commissionByDisciplineId: Record<number, number> = {};
+    for (const row of this.selectedDisciplineRows()) {
+      if (this.isAdditionalWorkDiscipline(row) && row.commissionId !== null) {
+        commissionByDisciplineId[row.discipline.externalId] = row.commissionId;
+      }
+    }
+
     this.loadingImport.set(true);
-    const commissionId = this.selectedCommissionId();
     this.journalService
       .importFromJournal({
         journalSpecialtyId: specialtyId,
@@ -689,7 +715,8 @@ export class JournalComponent implements OnInit {
         professorOverridesByStudent: Object.keys(professorOverridesByStudent).length
           ? professorOverridesByStudent : undefined,
         selectedStudentExternalIds,
-        commissionId: commissionId ?? undefined,
+        commissionByDisciplineId: Object.keys(commissionByDisciplineId).length
+          ? commissionByDisciplineId : undefined,
       })
       .subscribe({
         next: (result) => {
@@ -762,6 +789,47 @@ export class JournalComponent implements OnInit {
     if (!date) return '—';
     const [y, m, d] = date.split('-');
     return `${d}.${m}.${y}`;
+  }
+
+  isAdditionalWorkDiscipline(row: DisciplineRow): boolean {
+    return this.ADDITIONAL_WORK_TYPES.includes(row.discipline.assessmentType ?? 0);
+  }
+
+  isCommissionActive(c: Commission): boolean {
+    if (!c.endDate) return true;
+    return new Date(c.endDate) >= new Date(new Date().toDateString());
+  }
+
+  commissionDateLabel(c: Commission): string {
+    const end = c.endDate ? this.formatCommissionDate(c.endDate) : '...';
+    return `${this.formatCommissionDate(c.startDate)} — ${end}`;
+  }
+
+  openCommissionPickerForRow(row: DisciplineRow) {
+    this.showInactiveCommissions.set(false);
+    this.commissionPickerRow.set(row);
+  }
+
+  closeCommissionPicker() { this.commissionPickerRow.set(null); }
+
+  selectCommission(c: Commission) {
+    const row = this.commissionPickerRow();
+    if (row) {
+      this.disciplineRows.update(rows =>
+        rows.map(r => r === row ? { ...r, commissionId: c.id } : r)
+      );
+    }
+    this.commissionPickerRow.set(null);
+  }
+
+  getRowCommission(row: DisciplineRow): Commission | null {
+    if (row.commissionId === null) return null;
+    return this.commissions().find(c => c.id === row.commissionId) ?? null;
+  }
+
+  professorName(id: number): string {
+    const p = this.professors().find(p => p.id === id);
+    return p ? `${p.lastName} ${p.firstName}` : `#${id}`;
   }
 
   degreeLabel(value: string) {

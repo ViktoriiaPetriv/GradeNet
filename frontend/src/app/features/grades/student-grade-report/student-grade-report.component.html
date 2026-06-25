@@ -78,7 +78,7 @@
               <td class="text-center">
                 @if (latestGrade(d); as g) { {{ g.universityGrade }} } @else { — }
               </td>
-              <td class="text-center">{{ nationalLabel(latestGrade(d)?.nationalGrade) }}</td>
+              <td class="text-center">{{ disciplineNationalLabel(d) }}</td>
               <td>{{ formatProfessor(d.professorName) }}</td>
               <td class="text-center">{{ formatDate(d.reportDate) }}</td>
             </tr>
@@ -117,7 +117,7 @@
               <td class="text-center">{{ i + 1 }}</td>
               <td class="col-discipline-cell">{{ w.title }}</td>
               <td class="text-center">{{ workAssessmentLabel(w.type) }}</td>
-              <td class="text-center">{{ w.courseWorkDetails?.ectsCredits ?? '—' }}</td>
+              <td class="text-center">{{ w.courseWorkDetails?.ectsCredits ?? w.ectsCredits ?? '—' }}</td>
               <td class="text-center">{{ workTotalHours(w) }}</td>
               <td class="text-center">{{ w.ectsGrade ?? '—' }}</td>
               <td class="text-center">{{ w.universityGrade ?? '—' }}</td>
@@ -154,7 +154,7 @@
             <tr [class]="workRowClass(w)">
               <td class="text-center">{{ i + 1 }}</td>
               <td class="col-discipline-cell">{{ w.title }}</td>
-              <td class="text-center">{{ w.practiceDetails?.ectsCredits ?? '—' }}</td>
+              <td class="text-center">{{ w.practiceDetails?.ectsCredits ?? w.ectsCredits ?? '—' }}</td>
               <td class="text-center">{{ workTotalHours(w) }}</td>
               <td class="text-center">{{ w.ectsGrade ?? '—' }}</td>
               <td class="text-center">{{ w.universityGrade ?? '—' }}</td>

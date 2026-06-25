@@ -1,0 +1,18 @@
+{
+  "external_id": 240,
+  "name": "Агрохімія",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91601, "university_grade": 79, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" },
+    { "student_external_id": 91602, "university_grade": 73, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" },
+    { "student_external_id": 91603, "university_grade": 67, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" },
+    { "student_external_id": 91604, "university_grade": 63, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" },
+    { "student_external_id": 91604, "university_grade": 74, "attempt": 2, "assessment_type": 11, "assessment_date": "2024-06-30" },
+    { "student_external_id": 91605, "university_grade": 83, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" },
+    { "student_external_id": 91606, "university_grade": 90, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" },
+    { "student_external_id": 91607, "university_grade": 66, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-06-16" }
+  ]
+}

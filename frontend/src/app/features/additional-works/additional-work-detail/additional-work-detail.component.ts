@@ -144,18 +144,14 @@ export class AdditionalWorkDetailComponent implements OnInit, OnDestroy {
     else if (s >= 70) ects = 'C';
     else if (s >= 60) ects = 'D';
     else if (s >= 50) ects = 'E';
-    else if (s >= 26) ects = 'FE';
+    else if (s >= 26) ects = 'FX';
     else              ects = 'F';
 
     let national: string;
-    if (type === 'EDUCATIONAL_PRACTICE' || type === 'PRODUCTION_PRACTICE') {
-      national = s >= 50 ? 'PASSED' : 'NOT_PASSED';
-    } else {
-      if (s >= 90)      national = 'FIVE';
-      else if (s >= 70) national = 'FOUR';
-      else if (s >= 50) national = 'THREE';
-      else              national = 'TWO';
-    }
+    if (s >= 90)      national = 'EXCELLENT';
+    else if (s >= 70) national = 'GOOD';
+    else if (s >= 50) national = 'SATISFACTORY';
+    else              national = 'UNSATISFACTORY';
 
     return { ects, national };
   }

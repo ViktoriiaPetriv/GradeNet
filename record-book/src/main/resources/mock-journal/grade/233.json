@@ -1,0 +1,16 @@
+{
+  "external_id": 233,
+  "name": "Комп'ютерний зір",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91501, "university_grade": 84, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-18" },
+    { "student_external_id": 91502, "university_grade": 78, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-18" },
+    { "student_external_id": 91503, "university_grade": 89, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-18" },
+    { "student_external_id": 91504, "university_grade": 55, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-18" },
+    { "student_external_id": 91504, "university_grade": 71, "attempt": 2, "assessment_type": 12, "assessment_date": "2025-07-02" },
+    { "student_external_id": 91505, "university_grade": 81, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-18" }
+  ]
+}

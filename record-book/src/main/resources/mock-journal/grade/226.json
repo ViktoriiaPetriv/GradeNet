@@ -1,0 +1,18 @@
+{
+  "external_id": 226,
+  "name": "Проектування програмного забезпечення",
+  "academic_year": "2024/2025",
+  "semester": 1,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91401, "university_grade": 83, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91402, "university_grade": 76, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91403, "university_grade": 68, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91404, "university_grade": 80, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91405, "university_grade": 66, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91406, "university_grade": 91, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91407, "university_grade": 79, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" },
+    { "student_external_id": 91408, "university_grade": 73, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-19" }
+  ]
+}

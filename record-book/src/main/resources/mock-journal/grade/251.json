@@ -1,0 +1,17 @@
+{
+  "external_id": 251,
+  "name": "Готельно-ресторанний бізнес",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91801, "university_grade": 92, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-14" },
+    { "student_external_id": 91802, "university_grade": 55, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-14" },
+    { "student_external_id": 91802, "university_grade": 70, "attempt": 2, "assessment_type": 12, "assessment_date": "2024-06-28" },
+    { "student_external_id": 91803, "university_grade": 80, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-14" },
+    { "student_external_id": 91804, "university_grade": 74, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-14" },
+    { "student_external_id": 91805, "university_grade": 67, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-14" },
+    { "student_external_id": 91806, "university_grade": 77, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-14" }
+  ]
+}

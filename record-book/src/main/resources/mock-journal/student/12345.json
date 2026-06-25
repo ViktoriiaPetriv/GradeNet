@@ -1,0 +1,65 @@
+[
+  {
+    "external_id": 90001,
+    "first_name": "Олена",
+    "last_name": "Коваленко",
+    "patronymic": "Іванівна",
+    "birth": "2003-04-12",
+    "email": "o.kovalenko@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  },
+  {
+    "external_id": 90002,
+    "first_name": "Андрій",
+    "last_name": "Мельник",
+    "patronymic": "Олексійович",
+    "birth": "2003-07-25",
+    "email": "a.melnyk@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  },
+  {
+    "external_id": 90003,
+    "first_name": "Наталія",
+    "last_name": "Шевченко",
+    "patronymic": "Петрівна",
+    "birth": "2003-01-08",
+    "email": "n.shevchenko@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  },
+  {
+    "external_id": 90004,
+    "first_name": "Василь",
+    "last_name": "Бойко",
+    "patronymic": "Миколайович",
+    "birth": "2003-11-30",
+    "email": "v.boyko@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  },
+  {
+    "external_id": 90005,
+    "first_name": "Тетяна",
+    "last_name": "Поліщук",
+    "patronymic": "Василівна",
+    "birth": "2003-06-14",
+    "email": "t.polishchuk@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  },
+  {
+    "external_id": 90006,
+    "first_name": "Іван",
+    "last_name": "Литвиненко",
+    "patronymic": "Сергійович",
+    "birth": "2003-03-19",
+    "email": "i.lytvynenko@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  },
+  {
+    "external_id": 90007,
+    "first_name": "Марія",
+    "last_name": "Гончаренко",
+    "patronymic": "Андріївна",
+    "birth": "2003-09-02",
+    "email": "m.honcharenko@pnu.edu.ua",
+    "reg_start_date": "2022-09-01"
+  }
+]

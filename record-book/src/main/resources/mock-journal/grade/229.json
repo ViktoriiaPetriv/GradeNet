@@ -1,0 +1,19 @@
+{
+  "external_id": 229,
+  "name": "Бази даних",
+  "academic_year": "2023/2024",
+  "semester": 1,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91401, "university_grade": 82, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91402, "university_grade": 75, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91403, "university_grade": 67, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91404, "university_grade": 79, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91405, "university_grade": 63, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91405, "university_grade": 74, "attempt": 2, "assessment_type": 12, "assessment_date": "2024-02-05" },
+    { "student_external_id": 91406, "university_grade": 90, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91407, "university_grade": 78, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" },
+    { "student_external_id": 91408, "university_grade": 72, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-22" }
+  ]
+}

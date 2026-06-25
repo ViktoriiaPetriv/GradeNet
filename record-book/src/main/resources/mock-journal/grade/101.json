@@ -1,0 +1,15 @@
+{
+  "external_id": 101,
+  "academic_year": "2024/2025",
+  "semester": 1,
+  "ects_credits": 4,
+  "grades": [
+    { "student_external_id": 90001, "university_grade": 88, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-15" },
+    { "student_external_id": 90002, "university_grade": 74, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-15" },
+    { "student_external_id": 90003, "university_grade": 91, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-15" },
+    { "student_external_id": 90004, "university_grade": 65, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-15" },
+    { "student_external_id": 90005, "university_grade": 82, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-15" },
+    { "student_external_id": 90006, "university_grade": 57, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-15" },
+    { "student_external_id": 90007, "university_grade": 95, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-01-15" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "external_id": 250,
+  "name": "Організація туризму",
+  "academic_year": "2023/2024",
+  "semester": 1,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91801, "university_grade": 88, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-01-19" },
+    { "student_external_id": 91802, "university_grade": 73, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-01-19" },
+    { "student_external_id": 91803, "university_grade": 85, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-01-19" },
+    { "student_external_id": 91804, "university_grade": 79, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-01-19" },
+    { "student_external_id": 91805, "university_grade": 68, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-01-19" },
+    { "student_external_id": 91806, "university_grade": 81, "attempt": 1, "assessment_type": 11, "assessment_date": "2024-01-19" }
+  ]
+}

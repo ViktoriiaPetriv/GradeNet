@@ -1,0 +1,17 @@
+{
+  "external_id": 243,
+  "name": "Теорія соціальної роботи",
+  "academic_year": "2022/2023",
+  "semester": 1,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91701, "university_grade": 85, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" },
+    { "student_external_id": 91702, "university_grade": 70, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" },
+    { "student_external_id": 91703, "university_grade": 78, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" },
+    { "student_external_id": 91704, "university_grade": 91, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" },
+    { "student_external_id": 91705, "university_grade": 79, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" },
+    { "student_external_id": 91706, "university_grade": 82, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" },
+    { "student_external_id": 91707, "university_grade": 66, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-01-26" }
+  ]
+}

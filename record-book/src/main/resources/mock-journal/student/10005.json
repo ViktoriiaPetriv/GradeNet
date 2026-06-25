@@ -1,0 +1,10 @@
+[
+  { "external_id": 91401, "first_name": "Дмитро",   "last_name": "Кравченко",   "patronymic": "Іванович",     "birth": "2003-05-23", "email": "d.kravchenko@pnu.edu.ua",  "reg_start_date": "2022-09-01" },
+  { "external_id": 91402, "first_name": "Анна",     "last_name": "Шульга",      "patronymic": "Петрівна",     "birth": "2004-03-07", "email": "a.shulha@pnu.edu.ua",      "reg_start_date": "2022-09-01" },
+  { "external_id": 91403, "first_name": "Микола",   "last_name": "Яремченко",   "patronymic": "Сергійович",   "birth": "2003-10-19", "email": "m.yaremchenko@pnu.edu.ua", "reg_start_date": "2022-09-01" },
+  { "external_id": 91404, "first_name": "Людмила",  "last_name": "Гнатенко",    "patronymic": "Василівна",    "birth": "2003-07-31", "email": "l.hnatenko@pnu.edu.ua",    "reg_start_date": "2022-09-01" },
+  { "external_id": 91405, "first_name": "Ігор",     "last_name": "Борщенко",    "patronymic": "Олегович",     "birth": "2003-01-12", "email": "i.borshchenko@pnu.edu.ua", "reg_start_date": "2022-09-01" },
+  { "external_id": 91406, "first_name": "Оксана",   "last_name": "Руденко",     "patronymic": "Андріївна",    "birth": "2004-06-04", "email": "o.rudenko@pnu.edu.ua",     "reg_start_date": "2022-09-01" },
+  { "external_id": 91407, "first_name": "Артем",    "last_name": "Черненко",    "patronymic": "Миколайович",  "birth": "2003-04-16", "email": "a.chernenko@pnu.edu.ua",   "reg_start_date": "2022-09-01" },
+  { "external_id": 91408, "first_name": "Наталія",  "last_name": "Козаченко",   "patronymic": "Іванівна",     "birth": "2003-12-25", "email": "n.kozachenko@pnu.edu.ua",  "reg_start_date": "2022-09-01" }
+]

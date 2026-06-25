@@ -8,6 +8,11 @@ export interface AdditionalWork {
   type: WorkType
   title: string
   eventDate?: string
+  semester?: number
+  academicYear?: string
+  totalHours?: number
+  ectsCredits?: number
+  state?: WorkState
   universityGrade?: number
   nationalGrade?: string
   ectsGrade?: string
