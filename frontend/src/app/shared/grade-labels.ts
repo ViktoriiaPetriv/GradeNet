@@ -8,12 +8,12 @@ export const NATIONAL_GRADE_LABELS: Record<string, string> = {
 };
 
 export const WORK_NATIONAL_GRADE_LABELS: Record<string, string> = {
-  FIVE: 'Відмінно',
-  FOUR: 'Добре',
-  THREE: 'Задовільно',
-  TWO: 'Незадовільно',
+  EXCELLENT: '5',
+  GOOD: '4',
+  SATISFACTORY: '3',
+  UNSATISFACTORY: '2',
   PASSED: 'Зараховано',
-  NOT_PASSED: 'Не зараховано',
+  FAILED: 'Не зараховано',
 };
 
 export function nationalGradeLabel(g: string | undefined | null): string {

@@ -1,0 +1,16 @@
+{
+  "external_id": 220,
+  "name": "Алгебра та геометрія",
+  "academic_year": "2022/2023",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91301, "university_grade": 80, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-06-14" },
+    { "student_external_id": 91302, "university_grade": 89, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-06-14" },
+    { "student_external_id": 91303, "university_grade": 68, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-06-14" },
+    { "student_external_id": 91304, "university_grade": 74, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-06-14" },
+    { "student_external_id": 91305, "university_grade": 82, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-06-14" },
+    { "student_external_id": 91306, "university_grade": 64, "attempt": 1, "assessment_type": 11, "assessment_date": "2023-06-14" }
+  ]
+}

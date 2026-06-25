@@ -1,0 +1,18 @@
+{
+  "external_id": 210,
+  "name": "Проектний менеджмент",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91101, "university_grade": 90, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" },
+    { "student_external_id": 91102, "university_grade": 84, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" },
+    { "student_external_id": 91103, "university_grade": 79, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" },
+    { "student_external_id": 91104, "university_grade": 73, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" },
+    { "student_external_id": 91105, "university_grade": 86, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" },
+    { "student_external_id": 91106, "university_grade": 57, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" },
+    { "student_external_id": 91106, "university_grade": 71, "attempt": 2, "assessment_type": 12, "assessment_date": "2025-07-04" },
+    { "student_external_id": 91107, "university_grade": 77, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-20" }
+  ]
+}

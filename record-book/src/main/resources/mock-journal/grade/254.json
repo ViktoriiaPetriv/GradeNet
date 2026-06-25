@@ -1,0 +1,16 @@
+{
+  "external_id": 254,
+  "name": "Екскурсознавство",
+  "academic_year": "2022/2023",
+  "semester": 2,
+  "ects_credits": 3,
+  "total_hours": 90,
+  "grades": [
+    { "student_external_id": 91801, "university_grade": 87, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-17" },
+    { "student_external_id": 91802, "university_grade": 68, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-17" },
+    { "student_external_id": 91803, "university_grade": 82, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-17" },
+    { "student_external_id": 91804, "university_grade": 75, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-17" },
+    { "student_external_id": 91805, "university_grade": 72, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-17" },
+    { "student_external_id": 91806, "university_grade": 78, "attempt": 1, "assessment_type": 12, "assessment_date": "2023-06-17" }
+  ]
+}

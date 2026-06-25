@@ -1,0 +1,18 @@
+{
+  "external_id": 228,
+  "name": "Веб-технології",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91401, "university_grade": 88, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91402, "university_grade": 79, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91403, "university_grade": 72, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91404, "university_grade": 81, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91405, "university_grade": 65, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91406, "university_grade": 93, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91407, "university_grade": 75, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" },
+    { "student_external_id": 91408, "university_grade": 69, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-06-17" }
+  ]
+}

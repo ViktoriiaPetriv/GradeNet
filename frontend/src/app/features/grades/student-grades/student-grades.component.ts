@@ -57,7 +57,10 @@ export class StudentGradesComponent implements OnInit {
   allSemesters = computed(() => {
     const semesters = new Set<number>();
     this.disciplines().forEach(d => { if (d.semester !== null) semesters.add(d.semester); });
-    this.additionalWorks().forEach(w => { if (w.courseWorkDetails?.semester) semesters.add(w.courseWorkDetails.semester); });
+    this.additionalWorks().forEach(w => {
+      const sem = w.courseWorkDetails?.semester ?? w.semester;
+      if (sem) semesters.add(sem);
+    });
     return [...semesters].sort((a, b) => a - b);
   });
 
@@ -94,13 +97,13 @@ export class StudentGradesComponent implements OnInit {
 
     const filteredWorks = this.additionalWorks().filter(w => {
       if (sem === null) return true;
-      const wSem = w.courseWorkDetails?.semester ?? null;
+      const wSem = w.courseWorkDetails?.semester ?? w.semester ?? null;
       return wSem === sem;
     });
     const attemptCounters = new Map<WorkType, number>();
     const workRows: DisplayRow[] = filteredWorks
       .map(w => {
-        const state: WorkState | undefined = w.courseWorkDetails?.state ?? w.qualificationDetails?.state;
+        const state: WorkState | undefined = w.courseWorkDetails?.state ?? w.qualificationDetails?.state ?? (w.state as WorkState | undefined);
         const result = state ? (resultFromState[state] ?? null) : null;
         const needsAttempt = w.type === 'COURSE_WORK' || w.type === 'EDUCATIONAL_PRACTICE' || w.type === 'PRODUCTION_PRACTICE';
         const attempt = needsAttempt
@@ -110,11 +113,11 @@ export class StudentGradesComponent implements OnInit {
           kind: 'work',
           name: w.title,
           workType: w.type,
-          academicYear: '—',
-          semester: w.courseWorkDetails?.semester ?? null,
+          academicYear: w.academicYear ?? '—',
+          semester: w.courseWorkDetails?.semester ?? w.semester ?? null,
           attempt,
-          ectsCredits: w.practiceDetails?.ectsCredits ?? w.courseWorkDetails?.ectsCredits ?? null,
-          totalHours: w.courseWorkDetails?.totalHours ?? w.practiceDetails?.totalHours ?? null,
+          ectsCredits: w.practiceDetails?.ectsCredits ?? w.courseWorkDetails?.ectsCredits ?? w.ectsCredits ?? null,
+          totalHours: w.courseWorkDetails?.totalHours ?? w.practiceDetails?.totalHours ?? w.totalHours ?? null,
           universityGrade: w.universityGrade ?? null,
           ectsGrade: w.ectsGrade ?? null,
           nationalGradeLabel: this.workNationalLabel(w.nationalGrade),

@@ -1,0 +1,19 @@
+{
+  "external_id": 217,
+  "name": "Трудове право",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91201, "university_grade": 83, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91202, "university_grade": 69, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91203, "university_grade": 77, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91204, "university_grade": 92, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91205, "university_grade": 84, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91206, "university_grade": 65, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91207, "university_grade": 80, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91208, "university_grade": 76, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" },
+    { "student_external_id": 91209, "university_grade": 78, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-11" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "external_id": 242,
+  "name": "Захист рослин",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91601, "university_grade": 81, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91602, "university_grade": 75, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91603, "university_grade": 69, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91604, "university_grade": 67, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91605, "university_grade": 84, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91606, "university_grade": 89, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91607, "university_grade": 62, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-19" },
+    { "student_external_id": 91607, "university_grade": 71, "attempt": 2, "assessment_type": 12, "assessment_date": "2025-07-03" }
+  ]
+}

@@ -2,6 +2,7 @@ package org.bachelor.orgservice.service.impl;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.bachelor.orgservice.config.GradeServiceClient;
 import org.bachelor.orgservice.exception.EntityExistsException;
 import org.bachelor.orgservice.exception.NotFoundException;
 import org.bachelor.orgservice.exception.RestException;
@@ -17,6 +18,7 @@ import org.bachelor.orgservice.model.entity.OrgType;
 import org.bachelor.orgservice.model.entity.Organization;
 import org.bachelor.orgservice.model.entity.Specialty;
 import org.bachelor.orgservice.repository.OrganizationRepository;
+import org.bachelor.orgservice.repository.SpecialtyOfferingRepository;
 import org.bachelor.orgservice.repository.SpecialtyRepository;
 import org.bachelor.orgservice.repository.SpecialtySpecification;
 import org.bachelor.orgservice.service.SpecialtyService;
@@ -36,7 +38,9 @@ public class SpecialtyServiceImpl implements SpecialtyService {
 
     private final SpecialtyRepository specialtyRepository;
     private final OrganizationRepository organizationRepository;
+    private final SpecialtyOfferingRepository specialtyOfferingRepository;
     private final SpecialtyMapper specialtyMapper;
+    private final GradeServiceClient gradeServiceClient;
 
     @Override
     public SpecialtyDTO create(SpecialtyRequestDTO dto) {
@@ -114,11 +118,20 @@ public class SpecialtyServiceImpl implements SpecialtyService {
     }
 
     @Override
-        public void delete(Long id) {
+    public void delete(Long id) {
         SecurityUtils.requireAdmin();
 
         Specialty specialty = specialtyRepository.findById(id)
                 .orElseThrow(() -> new NotFoundException("Спеціальність не знайдено"));
+
+        List<Long> offeringIds = specialtyOfferingRepository.findAllBySpecialtyId(id)
+                .stream()
+                .map(o -> o.getId())
+                .toList();
+
+        if (gradeServiceClient.hasAnySpecialtyDisciplines(offeringIds)) {
+            throw new RestException("Неможливо видалити спеціальність: існують прив'язані дисципліни або залікові книжки");
+        }
 
         specialtyRepository.delete(specialty);
     }

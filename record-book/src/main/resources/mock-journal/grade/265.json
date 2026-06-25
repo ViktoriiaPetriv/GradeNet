@@ -1,0 +1,20 @@
+{
+  "external_id": 265,
+  "name": "Навчальна практика",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91201, "university_grade": 86, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91202, "university_grade": 71, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91203, "university_grade": 79, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91204, "university_grade": 93, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91205, "university_grade": 82, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91206, "university_grade": 44, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91206, "university_grade": 60, "attempt": 2, "assessment_type": 21, "assessment_date": "2024-07-06" },
+    { "student_external_id": 91207, "university_grade": 88, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91208, "university_grade": 74, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" },
+    { "student_external_id": 91209, "university_grade": 77, "attempt": 1, "assessment_type": 21, "assessment_date": "2024-06-22" }
+  ]
+}

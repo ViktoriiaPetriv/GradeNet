@@ -1,0 +1,15 @@
+{
+  "external_id": 231,
+  "name": "Машинне навчання",
+  "academic_year": "2024/2025",
+  "semester": 1,
+  "ects_credits": 6,
+  "total_hours": 180,
+  "grades": [
+    { "student_external_id": 91501, "university_grade": 86, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-23" },
+    { "student_external_id": 91502, "university_grade": 77, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-23" },
+    { "student_external_id": 91503, "university_grade": 93, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-23" },
+    { "student_external_id": 91504, "university_grade": 70, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-23" },
+    { "student_external_id": 91505, "university_grade": 83, "attempt": 1, "assessment_type": 11, "assessment_date": "2025-01-23" }
+  ]
+}

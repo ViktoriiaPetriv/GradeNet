@@ -44,4 +44,9 @@ public class SpecialtyDisciplineController {
     public boolean existsBySpecialtyOffering(@RequestParam Long specialtyOfferingId) {
         return specialtyDisciplineService.existsBySpecialtyOfferingId(specialtyOfferingId);
     }
+
+    @GetMapping("/exists-by-offerings")
+    public boolean existsBySpecialtyOfferingIds(@RequestParam List<Long> ids) {
+        return specialtyDisciplineService.existsBySpecialtyOfferingIdIn(ids);
+    }
 }

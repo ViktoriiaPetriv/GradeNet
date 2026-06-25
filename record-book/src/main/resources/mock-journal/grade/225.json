@@ -1,0 +1,19 @@
+{
+  "external_id": 225,
+  "name": "Об'єктно-орієнтоване програмування",
+  "academic_year": "2023/2024",
+  "semester": 1,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91401, "university_grade": 85, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91402, "university_grade": 78, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91403, "university_grade": 70, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91404, "university_grade": 83, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91405, "university_grade": 55, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91405, "university_grade": 68, "attempt": 2, "assessment_type": 12, "assessment_date": "2024-02-06" },
+    { "student_external_id": 91406, "university_grade": 92, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91407, "university_grade": 77, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" },
+    { "student_external_id": 91408, "university_grade": 71, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-23" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "external_id": 269,
+  "name": "Курсова робота",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 3,
+  "total_hours": 90,
+  "grades": [
+    { "student_external_id": 91401, "university_grade": 86, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91402, "university_grade": 79, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91403, "university_grade": 71, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91404, "university_grade": 83, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91405, "university_grade": 67, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91406, "university_grade": 94, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91407, "university_grade": 77, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" },
+    { "student_external_id": 91408, "university_grade": 74, "attempt": 1, "assessment_type": 40, "assessment_date": "2025-06-12" }
+  ]
+}

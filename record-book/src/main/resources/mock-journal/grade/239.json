@@ -1,0 +1,18 @@
+{
+  "external_id": 239,
+  "name": "Фізіологія рослин",
+  "academic_year": "2023/2024",
+  "semester": 1,
+  "ects_credits": 4,
+  "total_hours": 120,
+  "grades": [
+    { "student_external_id": 91601, "university_grade": 85, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91602, "university_grade": 78, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91603, "university_grade": 70, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91604, "university_grade": 68, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91605, "university_grade": 86, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91606, "university_grade": 92, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91607, "university_grade": 63, "attempt": 1, "assessment_type": 12, "assessment_date": "2024-01-25" },
+    { "student_external_id": 91607, "university_grade": 72, "attempt": 2, "assessment_type": 12, "assessment_date": "2024-02-08" }
+  ]
+}

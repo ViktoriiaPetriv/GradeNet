@@ -1,0 +1,9 @@
+[
+  { "external_id": 91101, "first_name": "Катерина", "last_name": "Лисенко",     "patronymic": "Іванівна",     "birth": "2001-05-19", "email": "k.lysenko@pnu.edu.ua",     "reg_start_date": "2024-09-01" },
+  { "external_id": 91102, "first_name": "Богдан",   "last_name": "Федоренко",   "patronymic": "Олегович",     "birth": "2000-11-07", "email": "b.fedorenko@pnu.edu.ua",   "reg_start_date": "2024-09-01" },
+  { "external_id": 91103, "first_name": "Оксана",   "last_name": "Білик",       "patronymic": "Петрівна",     "birth": "2001-03-24", "email": "o.bilyk@pnu.edu.ua",       "reg_start_date": "2024-09-01" },
+  { "external_id": 91104, "first_name": "Юрій",     "last_name": "Кириленко",   "patronymic": "Васильович",   "birth": "2000-08-30", "email": "yu.kyrylenko@pnu.edu.ua",  "reg_start_date": "2024-09-01" },
+  { "external_id": 91105, "first_name": "Людмила",  "last_name": "Яременко",    "patronymic": "Сергіївна",    "birth": "2001-01-13", "email": "l.yaremenko@pnu.edu.ua",   "reg_start_date": "2024-09-01" },
+  { "external_id": 91106, "first_name": "Сергій",   "last_name": "Павленко",    "patronymic": "Андрійович",   "birth": "2000-07-22", "email": "s.pavlenko@pnu.edu.ua",    "reg_start_date": "2024-09-01" },
+  { "external_id": 91107, "first_name": "Аліна",    "last_name": "Гавриленко",  "patronymic": "Миколаївна",   "birth": "2001-09-08", "email": "a.havrylenko@pnu.edu.ua",  "reg_start_date": "2024-09-01" }
+]

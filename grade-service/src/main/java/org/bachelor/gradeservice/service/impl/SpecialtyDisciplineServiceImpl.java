@@ -69,6 +69,12 @@ public class SpecialtyDisciplineServiceImpl implements SpecialtyDisciplineServic
     }
 
     @Override
+    public boolean existsBySpecialtyOfferingIdIn(List<Long> specialtyOfferingIds) {
+        if (specialtyOfferingIds == null || specialtyOfferingIds.isEmpty()) return false;
+        return specialtyDisciplineRepository.existsBySpecialtyOfferingIdIn(specialtyOfferingIds);
+    }
+
+    @Override
     public List<SpecialtyDisciplineDTO> getAll(SpecialtyDisciplineFilter filter) {
         Specification<SpecialtyDiscipline> spec = Specification.allOf(
                 byDisciplineId(filter.getDisciplineId()),

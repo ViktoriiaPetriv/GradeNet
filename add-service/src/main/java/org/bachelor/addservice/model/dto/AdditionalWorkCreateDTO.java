@@ -24,6 +24,11 @@ public class AdditionalWorkCreateDTO {
     private String title;
 
     private LocalDate eventDate;
+    private Integer semester;
+    private String academicYear;
+    private Integer totalHours;
+    private Integer ectsCredits;
+    private String state;
     private Integer universityGrade;
 
     @Size(max = 20)

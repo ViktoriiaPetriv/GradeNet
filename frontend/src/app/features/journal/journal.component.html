@@ -266,6 +266,28 @@
             </button>
           </div>
           @if (row.selected) {
+          @if (isAdditionalWorkDiscipline(row)) {
+          <div class="disc-commission-row">
+            <span class="attempt-label"><i class="pi pi-sitemap"></i> Комісія</span>
+            <button type="button" class="commission-picker-btn" [class.selected]="getRowCommission(row)"
+              (click)="openCommissionPickerForRow(row)">
+              @if (getRowCommission(row); as c) {
+                <div class="commission-selected-info">
+                  <i class="pi pi-sitemap"></i>
+                  <span>{{ commissionDateLabel(c) }}</span>
+                  <span class="commission-member-count">{{ c.members.length }} членів</span>
+                </div>
+              } @else {
+                <span class="placeholder-text"><i class="pi pi-search"></i> Оберіть комісію</span>
+              }
+            </button>
+            @if (!getRowCommission(row)) {
+              <i class="pi pi-exclamation-circle field-status-error" style="align-self:center"></i>
+            } @else {
+              <i class="pi pi-check field-status-ok" style="align-self:center"></i>
+            }
+          </div>
+          } @else {
           <div class="disc-attempts">
             @for (attempt of row.discipline.attempts; track attempt) {
             @let key = profKey(row.discipline.externalId, attempt);
@@ -308,6 +330,8 @@
               {{ row.showStudentOverrides ? 'Сховати розподіл по студентах' : 'Розподіл по студентах' }}
             </button>
           </div>
+          }
+
 
           @if (row.showStudentOverrides) {
           <div class="student-overrides">
@@ -413,7 +437,11 @@
       @if (!canImport() && selectedDisciplineRows().length > 0) {
       <div class="warn-hint" style="margin-top:1rem;font-size:0.82rem">
         <i class="pi pi-exclamation-triangle"></i>
-        Призначте викладача для всіх вибраних дисциплін та оберіть пропозицію.
+        @if (hasUnassignedAdditionalWorks()) {
+          Оберіть комісію для кожної додаткової роботи.
+        } @else {
+          Призначте викладача для всіх вибраних дисциплін та оберіть пропозицію.
+        }
       </div>
       }
     </div>
@@ -582,32 +610,12 @@
     }
   </div>
 
-  @if (hasAdditionalWorkDisciplines()) {
-  <div class="card commission-card">
-    <h3 class="card-title"><i class="pi pi-sitemap"></i> Комісія для додаткових робіт</h3>
-    <p class="card-desc">
-      Серед обраних дисциплін є практики, курсові або кваліфікаційні роботи. Оберіть комісію, до якої будуть прив'язані ці роботи.
-    </p>
-    <select class="form-select commission-select"
-            [ngModel]="selectedCommissionId()"
-            (ngModelChange)="selectedCommissionId.set($event ? +$event : null)">
-      <option [ngValue]="null">— Оберіть комісію —</option>
-      @for (c of commissions(); track c.id) {
-        <option [ngValue]="c.id">
-          {{ formatCommissionDate(c.startDate) }} — {{ c.endDate ? formatCommissionDate(c.endDate) : '...' }}
-          ({{ c.members.length }} членів)
-        </option>
-      }
-    </select>
-  </div>
-  }
-
   <div class="actions">
     <button class="btn-secondary" (click)="goToDisciplinesStep()">
       <i class="pi pi-arrow-left"></i> Назад
     </button>
     <button class="btn-import"
-            [disabled]="loadingImport() || loadingPreview() || (hasAdditionalWorkDisciplines() && !selectedCommissionId())"
+            [disabled]="loadingImport() || loadingPreview()"
             (click)="executeImport()">
       @if (loadingImport()) { <i class="pi pi-spin pi-spinner"></i> Імпорт... }
       @else { <i class="pi pi-upload"></i> Розпочати імпорт }
@@ -689,6 +697,62 @@
   }
 
 </div>
+
+@if (commissionPickerOpen()) {
+  <app-modal title="Оберіть комісію" size="md" (close)="closeCommissionPicker()">
+    <div class="commission-picker-content">
+      @if (commissions().length === 0) {
+        <div class="commission-empty">Комісій не знайдено</div>
+      }
+      @if (activeCommissions().length > 0) {
+        <div class="picker-group-label"><i class="pi pi-check-circle"></i> Активні</div>
+        @for (c of activeCommissions(); track c.id) {
+          <ng-container *ngTemplateOutlet="commissionCard; context: { $implicit: c }"></ng-container>
+        }
+      } @else {
+        <div class="commission-empty">Активних комісій немає</div>
+      }
+      @if (inactiveCommissions().length > 0) {
+        <button class="toggle-inactive-btn" (click)="showInactiveCommissions.set(!showInactiveCommissions())">
+          <i class="pi" [class.pi-chevron-right]="!showInactiveCommissions()" [class.pi-chevron-down]="showInactiveCommissions()"></i>
+          Неактивні комісії ({{ inactiveCommissions().length }})
+        </button>
+        @if (showInactiveCommissions()) {
+          @for (c of inactiveCommissions(); track c.id) {
+            <ng-container *ngTemplateOutlet="commissionCard; context: { $implicit: c }"></ng-container>
+          }
+        }
+      }
+    </div>
+  </app-modal>
+}
+
+<ng-template #commissionCard let-c>
+  <div class="commission-card" [class.active]="commissionPickerRow()?.commissionId === c.id" (click)="selectCommission(c)">
+    <div class="commission-card-dates">
+      <i class="pi pi-calendar"></i>
+      <strong>{{ commissionDateLabel(c) }}</strong>
+      @if (isCommissionActive(c)) {
+        <span class="comm-status-active">Активна</span>
+      } @else {
+        <span class="comm-status-inactive">Неактивна</span>
+      }
+      @if (commissionPickerRow()?.commissionId === c.id) {
+        <i class="pi pi-check selected-check"></i>
+      }
+    </div>
+    <div class="commission-card-members">
+      @if (c.members.length === 0) {
+        <span class="no-members">Членів немає</span>
+      }
+      @for (m of c.members; track m.id) {
+        <span class="commission-member-chip" [class.head-chip]="m.isHead">
+          {{ professorName(m.professorId) }}{{ m.isHead ? ' (Голова)' : '' }}
+        </span>
+      }
+    </div>
+  </div>
+</ng-template>
 
 @if (tooltipVisible()) {
   <div class="error-tooltip-fixed"

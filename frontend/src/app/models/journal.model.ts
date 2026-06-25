@@ -24,6 +24,7 @@ export interface JournalDisciplineStatus {
   academicYear: string | null;
   existsInSystem: boolean;
   attempts: number[];
+  assessmentType: number | null;
 }
 
 export interface JournalStudentGrade {
@@ -53,8 +54,8 @@ export interface JournalImportRequest {
   /** discipline_external_id → { attempt → { studentExternalId → professorId } } */
   professorOverridesByStudent?: Record<number, Record<number, Record<number, number>>>;
   selectedStudentExternalIds?: number[];
-  /** Required for disciplines with additional work assessment types (21, 22, 32, 40). */
-  commissionId?: number;
+  /** discipline_external_id → commissionId, for additional work types (21, 22, 32, 40). */
+  commissionByDisciplineId?: Record<number, number>;
 }
 
 export interface JournalImportError {

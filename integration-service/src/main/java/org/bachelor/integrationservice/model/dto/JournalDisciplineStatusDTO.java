@@ -12,4 +12,5 @@ public class JournalDisciplineStatusDTO {
     private String academicYear;
     private boolean existsInSystem;
     private List<Integer> attempts;
+    private Integer assessmentType;
 }

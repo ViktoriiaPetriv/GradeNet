@@ -142,6 +142,15 @@ services:
       - grade-net-network
 
 
+  record-book-app:
+    image: ghcr.io/${GITHUB_OWNER}/gradenet-record-book:${IMAGE_TAG:-latest}
+    container_name: record-book-app
+    restart: always
+    environment:
+      SERVER_PORT: 8085
+    networks:
+      - grade-net-network
+
   integration-service-app:
     image: ghcr.io/${GITHUB_OWNER}/gradenet-integration-service:${IMAGE_TAG:-latest}
     container_name: integration-service-app
@@ -154,6 +163,7 @@ services:
       - user-service-app
       - grade-service-app
       - add-service-app
+      - record-book-app
     environment:
       SPRING_PROFILES_ACTIVE: docker
       SERVER_PORT: ${INTEGRATION_APP_PORT:-8083}

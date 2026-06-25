@@ -1,0 +1,18 @@
+{
+  "external_id": 272,
+  "name": "Виробнича практика",
+  "academic_year": "2023/2024",
+  "semester": 2,
+  "ects_credits": 6,
+  "total_hours": 180,
+  "grades": [
+    { "student_external_id": 91601, "university_grade": 85, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91602, "university_grade": 78, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91603, "university_grade": 72, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91604, "university_grade": 68, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91605, "university_grade": 87, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91606, "university_grade": 93, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91607, "university_grade": 46, "attempt": 1, "assessment_type": 22, "assessment_date": "2024-06-23" },
+    { "student_external_id": 91607, "university_grade": 61, "attempt": 2, "assessment_type": 22, "assessment_date": "2024-07-07" }
+  ]
+}

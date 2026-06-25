@@ -2,6 +2,7 @@ package org.bachelor.orgservice.service.impl;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.bachelor.orgservice.config.GradeServiceClient;
 import org.bachelor.orgservice.exception.EntityExistsException;
 import org.bachelor.orgservice.exception.NotFoundException;
 import org.bachelor.orgservice.exception.RestException;
@@ -13,7 +14,10 @@ import org.bachelor.orgservice.model.dto.OrganizationShortDTO;
 import org.bachelor.orgservice.model.dto.PageResponse;
 import org.bachelor.orgservice.model.entity.OrgType;
 import org.bachelor.orgservice.model.entity.Organization;
+import org.bachelor.orgservice.model.entity.Specialty;
 import org.bachelor.orgservice.repository.OrganizationRepository;
+import org.bachelor.orgservice.repository.SpecialtyOfferingRepository;
+import org.bachelor.orgservice.repository.SpecialtyRepository;
 import org.bachelor.orgservice.service.OrganizationService;
 import org.bachelor.orgservice.utils.SecurityUtils;
 import org.springframework.data.domain.Pageable;
@@ -27,7 +31,10 @@ import java.util.List;
 public class OrganizationServiceImpl implements OrganizationService {
 
     private final OrganizationRepository organizationRepository;
+    private final SpecialtyRepository specialtyRepository;
+    private final SpecialtyOfferingRepository specialtyOfferingRepository;
     private final OrganizationMapper organizationMapper;
+    private final GradeServiceClient gradeServiceClient;
 
     @Override
     public OrganizationDTO create(OrganizationRequestDTO dto) {
@@ -109,6 +116,18 @@ public class OrganizationServiceImpl implements OrganizationService {
 
         if (organizationRepository.existsByParentId(id)) {
             throw new RestException("Неможливо видалити організацію, яка містить підпорядковані організації");
+        }
+
+        List<Long> specialtyIds = specialtyRepository.findAllByOrganizationIdIn(List.of(id))
+                .stream()
+                .map(Specialty::getId)
+                .toList();
+
+        if (!specialtyIds.isEmpty()) {
+            List<Long> offeringIds = specialtyOfferingRepository.findIdsBySpecialtyIdIn(specialtyIds);
+            if (gradeServiceClient.hasAnySpecialtyDisciplines(offeringIds)) {
+                throw new RestException("Неможливо видалити організацію: існують прив'язані дисципліни або залікові книжки");
+            }
         }
 
         organizationRepository.delete(organization);

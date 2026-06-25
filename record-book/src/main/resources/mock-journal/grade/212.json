@@ -1,0 +1,17 @@
+{
+  "external_id": 212,
+  "name": "Організаційна поведінка",
+  "academic_year": "2025/2026",
+  "semester": 2,
+  "ects_credits": 3,
+  "total_hours": 90,
+  "grades": [
+    { "student_external_id": 91101, "university_grade": 89, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" },
+    { "student_external_id": 91102, "university_grade": 81, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" },
+    { "student_external_id": 91103, "university_grade": 76, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" },
+    { "student_external_id": 91104, "university_grade": 69, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" },
+    { "student_external_id": 91105, "university_grade": 80, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" },
+    { "student_external_id": 91106, "university_grade": 67, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" },
+    { "student_external_id": 91107, "university_grade": 74, "attempt": 1, "assessment_type": 12, "assessment_date": "2026-06-10" }
+  ]
+}

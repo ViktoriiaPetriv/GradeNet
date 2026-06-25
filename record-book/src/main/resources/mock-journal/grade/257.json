@@ -1,0 +1,15 @@
+{
+  "external_id": 257,
+  "name": "Валютно-фінансові відносини",
+  "academic_year": "2024/2025",
+  "semester": 2,
+  "ects_credits": 5,
+  "total_hours": 150,
+  "grades": [
+    { "student_external_id": 91901, "university_grade": 82, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-16" },
+    { "student_external_id": 91902, "university_grade": 76, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-16" },
+    { "student_external_id": 91903, "university_grade": 90, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-16" },
+    { "student_external_id": 91904, "university_grade": 55, "attempt": 1, "assessment_type": 12, "assessment_date": "2025-06-16" },
+    { "student_external_id": 91904, "university_grade": 72, "attempt": 2, "assessment_type": 12, "assessment_date": "2025-06-30" }
+  ]
+}
